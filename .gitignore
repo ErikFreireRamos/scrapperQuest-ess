@@ -1,1 +1,9 @@
-.docx
+chrome_profile/
+
+__pycache__/
+*.pyc
+
+venv/
+env/
+.env
+*.docx
